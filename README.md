@@ -6,7 +6,9 @@ Building the context layer that AI agents reason over — at enterprise scale at
 
 #### 🔨 Currently building
 
-- **[crewlore](https://github.com/srijansk/crewlore)** — a local-first compiler that turns coding-agent sessions and agent-authored pull requests into a plaintext, citable team-knowledge book in your git repo. Every claim quotes the exact line it came from and records whether the team adopted it or tried it and declined. That field exists because of a measurement that ships in the repo: on 120 real agent PRs, a schema without it stored the rejected approach as current practice in roughly half of the declined ones. `pipx install crewlore`. v0.3.0, October 2026.
+<a href="https://github.com/srijansk/crewlore"><img alt="crewlore" src="https://raw.githubusercontent.com/srijansk/crewlore/main/docs/assets/wordmark.png" width="280"></a>
+
+- **[crewlore](https://github.com/srijansk/crewlore)** — a local-first compiler that turns coding-agent sessions and agent-authored pull requests into a plaintext, citable team-knowledge book in your git repo. Every claim quotes the exact line it came from and records whether the team adopted it or tried it and declined. That field exists because of a measurement that ships in the repo: on 120 real agent PRs, a schema without it stored the rejected approach as current practice in roughly half of the declined ones. `pipx install crewlore`. v0.4.2, October 2026.
 
 - **[agent-relay](https://github.com/srijansk/agent-relay)** — multi-agent workflows that learn from their own past runs. Plans, reviews, build logs and audits live in your git repo as markdown; `relay distill --llm` compresses past reviewer rejections into forward-looking lessons the next planner reads automatically. v0.2 launched April 2026. [Captured proof](https://github.com/srijansk/agent-relay/tree/main/docs/demo-output) — Run 1 (no lessons) hit the iteration cap; Run 2 (lessons in prompt) was approved on first pass with the reviewer citing each lesson by name.
 
